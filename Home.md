@@ -5,6 +5,14 @@
 * http://rsnapshot.org/
 * rsync --link-dest hardlink to files in DIR when unchanged
 
+# idea
+
+* backup to hotpluggable encrypted compressed external hdd
+* use rsnapshot style readable normal folders with hardlinks to use less space
+* use less space by spotting renamed/moved files
+* spot problems by making changes more visible
+* keep as much as possible within the limits of the available disk space
+
 # plan
 
 golang
@@ -36,3 +44,5 @@ golang
 * optimal plan for removing backups? https://en.wikipedia.org/wiki/Backup_rotation_scheme - "Weighted random distribution"
 * how to track what we already have? sha-1 of everything?
 * verifying latest backup
+* report on primary backup size vs total disk size
+* report on available history (simply list dated folders)
