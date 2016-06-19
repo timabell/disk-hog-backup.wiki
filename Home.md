@@ -46,3 +46,7 @@ golang
 * verifying latest backup
 * report on primary backup size vs total disk size
 * report on available history (simply list dated folders)
+
+# stuff
+
+* polling filesystem thing https://github.com/npat-efault/poller
